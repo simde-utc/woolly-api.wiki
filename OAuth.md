@@ -9,9 +9,9 @@ POST `/oauth/token`
 Payload :
 ```json
 {
-	grant_type: "password",
-	username: "<user_name>",
-	password: "<password>"
+	"grant_type": "password",
+	"username": "<user_name>",
+	"password": "<password>"
 }
 ```
 Réponse :
