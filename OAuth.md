@@ -3,17 +3,23 @@
 Woolly utilise OAuth 2.0 pour gérer les authentifications et les authorisations des clients de l'API.
 Le package utilisé est [django-oauth-toolkit](https://github.com/jazzband/django-oauth-toolkit).
 
-- GET `/oauth/applications/` : liste des applications
+GET `/oauth/applications/` : liste des applications
+
 ### Récupérer un token
+
 POST `/oauth/token`
+
 Payload :
 ```json
 {
-	"grant_type": "password",
-	"username": "<user_name>",
-	"password": "<password>"
+    "grant_type": "password",
+    "username": "<user_name>",
+    "password": "<password>",
+    "scope": "<scope>"
 }
 ```
+`scope` n'est spécifié que si l'on veut obtenir un scope particulier
+
 Réponse :
 ```
 {
